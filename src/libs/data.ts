@@ -1,6 +1,3 @@
-// src/lib/articles-data.ts
-// Data statis artikel untuk simulasi database
-
 import { Article } from "../types/article";
 
 export const articlesData: Article[] = [

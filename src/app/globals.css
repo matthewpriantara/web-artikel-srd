@@ -1,9 +1,8 @@
 @import "tailwindcss";
 
-/* Kita paksa warna dasar selalu terang */
 :root {
-  --background: #f9fafb; /* Warna abu-abu sangat muda/bersih */
-  --foreground: #171717; /* Warna teks gelap */
+  --background: #f9fafb; 
+  --foreground: #171717; 
 }
 
 @theme inline {
